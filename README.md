@@ -6,7 +6,7 @@ Iniciar minha carreira em **Suporte Técnico / Help Desk N1**, em uma equipe ond
 
 ---
 
-## 📚 Estudos atuais (Cisco Networking Academy)
+## 📚 Estudos a parti de 19/10/2026 (Cisco Networking Academy)
 
 - Redes: CCNA 1 – Introduction to Networks
 - Segurança: Cybersecurity Essentials, Defesa de Redes e Segurança de Endpoint
