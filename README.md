@@ -2,7 +2,7 @@
 
 ## 🎯 Objetivo
 
-Iniciar minha carreira em **Suporte Técnico / Help Desk N1**, em uma equipe onde eu possa aprender, contribuir e crescer com acompanhamento.
+Iniciar minha carreira em **Suporte Técnico / Help Desk N1**, em uma equipe onde eu possa aprender, contribuir e crescer 
 
 ---
 
