@@ -1,40 +1,48 @@
-# 👋 Olá, eu sou o Ariel (Dev Japa) 👍
+# 👋 Olá, eu sou o Ariel (Ariel-Japadev / Dev Japa)
+
+Estudante de **Técnico em Desenvolvimento de Sistemas** (Firjan SENAI) com base prática em **redes, Linux, cibersegurança e mecânica industrial**.
+
+---
 
 ## 🎯 Objetivo
 
-Iniciar minha carreira em **Suporte Técnico / Help Desk N1**, em uma equipe onde eu possa aprender, contribuir e crescer 
+Atuar em **Suporte Técnico / Help Desk N1**, **Redes / Infraestrutura** ou **Desenvolvimento de Sistemas (Júnior / Estágio)**, contribuindo com resolução de problemas, organização, aprendizagem contínua e evolução técnica constante.
 
 ---
 
-## 📚 Estudos a parti de 19/10/2026 (Cisco Networking Academy)
+## 📚 Formação e Estudos Atuais
 
-- Redes: CCNA 1 – Introduction to Networks
-- Segurança: Cybersecurity Essentials, Defesa de Redes e Segurança de Endpoint
-- Sistemas: Fundamentos de Linux
-- Inglês técnico: English for IT
-- Programação: C, C++ e JavaScript
-
-**Estudos paralelos:** Java (POO), Spring Boot e SQL.
-
----
-
-## 🛠️ Tecnologias e ferramentas
-
-- **Redes e sistemas:** noções de redes, Linux, Raspberry Pi
-- **Linguagens:** Java (lógica e POO), JavaScript, HTML5 e CSS3
-- **Versionamento:** Git e GitHub
+- **Técnico em Desenvolvimento de Sistemas** — Firjan SENAI *(início em novembro/2026)*
+- **Cisco Networking Academy** *(estudos iniciados em 19/10/2026)*:
+  - Redes: *CCNA 1 – Introduction to Networks*, roteamento, DHCP, ARP e NAT
+  - Segurança: *Cybersecurity Essentials*, *Defesa de Redes* e *Segurança de Endpoint*
+  - Sistemas e Idioma: *Fundamentos de Linux* (*Linux Unhatched*) e *English for IT*
+- **Desenvolvimento e Segurança (em andamento / planejados)**:
+  - Java (lógica, POO e Spring Boot), JavaScript, HTML5, CSS3 e SQL
+  - Python (*Python Essentials*), além de práticas em *TryHackMe*, *Hack The Box* e *OPSWAT*
 
 ---
 
-## 📁 Projetos
+## 🛠️ Tecnologias e Ferramentas
 
-- Em breve: laboratório de redes no Packet Tracer
-- Em breve: configuração de Linux com SSH em máquina virtual
-- Em breve: guia de problemas comuns de suporte técnico
+- **Sistemas e Redes:** Linux, Cisco Packet Tracer, redes TCP/IP, Raspberry Pi (IoT)
+- **Linguagens e Dados:** Java, JavaScript, HTML5, CSS3, SQL (e noções de C / C++)
+- **Ferramentas e Controle de Versão:** Git, GitHub, IntelliJ IDEA, simuladores de circuitos (Packet Tracer / CircuitVerse / Tinkercad)
 
 ---
-**my linkedin**
-<br>
+
+## 📁 Projetos e Laboratórios
+
+- **Laboratórios de Redes (Cisco Packet Tracer):** simulações de endereçamento, DHCP, ARP, NAT e comunicação entre redes.
+- **Sistemas e Administração Linux:** uso de terminal, permissões, configurações e ambientes em máquina virtual.
+- **Lógica e Desenvolvimento:** exercícios e projetos em Java, JavaScript e circuitos lógicos em laboratório.
+
+---
+
+## 🌐 Conecte-se comigo
+
+Compartilho meus estudos, laboratórios, códigos e evolução na área de tecnologia por aqui:
+
 <br>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arieldasilvaalves/)
 <br>
