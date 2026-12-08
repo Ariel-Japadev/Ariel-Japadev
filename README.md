@@ -29,6 +29,13 @@ Atuar em **Suporte Técnico / Help Desk N1**, **Redes / Infraestrutura** ou **De
 - **Linguagens e Dados:** Java, JavaScript, HTML5, CSS3, SQL (e noções de C / C++)
 - **Ferramentas e Controle de Versão:** Git, GitHub, IntelliJ IDEA, simuladores de circuitos (Packet Tracer / CircuitVerse / Tinkercad)
 
+<div align="left">
+  <img align="center" alt="JAPA-Java" height="35" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" />
+  <img align="center" alt="JAPA-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" />
+  <img align="center" alt="JAPA-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" />
+  <img align="center" alt="JAPA-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" />
+</div>
+
 ---
 
 ## 📁 Projetos e Laboratórios
@@ -41,28 +48,9 @@ Atuar em **Suporte Técnico / Help Desk N1**, **Redes / Infraestrutura** ou **De
 
 ## 🌐 Conecte-se comigo
 
-Compartilho meus estudos, laboratórios, códigos e evolução na área de tecnologia por aqui:
+Compartilho meus estudos, projetos e conquistas em tecnologia nas redes abaixo:
 
-<br>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arieldasilvaalves/)
-<br>
-
-
-  
-<div style="display: inline_block">
-Compartilho meus estudos, projetos e conquistas em tecnologia nessas redes abaixo:
-<br>
-  
-##
-<br>
-  <img align="center" alt="JAPA-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
- <img align="center" alt="JAPA-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="JAPA-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="JAPA-CSS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" />
-            
-          
-</div>
-<br>
 <div>
 <a href="https://www.youtube.com/@Dev_japa" target="_blank" ><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
  <a href="https://www.instagram.com/dev.japa_/"  target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
